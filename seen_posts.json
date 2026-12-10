@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_scan_at": "2026-12-10T15:02:14.388391+00:00",
+    "last_scan_at": "2026-12-10T15:12:35.700059+00:00",
     "last_sources_alert": "2026-11-23T21:05:55.563427+00:00",
     "seeded_sources": [
       "99freelas",
@@ -438,7 +438,6 @@
       "1483b17d956ad584ffe28aab4a5b263f76b08a0ad9b7d1e85553a523bdd04efb": "2026-11-22T06:00:46.334208+00:00",
       "148b19446b3e6ac87d3faa4e17acaa153e4e097344eda47f171da2033dde4f33": "2026-11-24T13:30:06.151711+00:00",
       "14b50520bdb5234b9890b2a12ed7eb3b9c4916019a22588b6ea824c052247b67": "2026-11-15T13:11:49.247456+00:00",
-      "14bd7500dc75d6c43266f3019fe08d1ef87092d9bd3fd8ada7de32955d486114": "2026-11-10T15:08:36.797092+00:00",
       "14f7bf73e6f0d502fe2bcbee57df526cd812f45f16615db7dcdbed3f6f2e9840": "2026-11-17T15:59:38.177389+00:00",
       "14fc9c5232303864780c57e6ea9b8bc097c8b6e8b41892809f2ee3d9ad595b29": "2026-11-12T18:50:58.176695+00:00",
       "1503e974459b586578f159f93003542bf0a1911400cf297e4f2fa753a41e888c": "2026-11-28T22:24:14.455533+00:00",
@@ -2354,7 +2353,6 @@
       "6ee9c576b710d74d8f919dc12daac94640b70a90222beccc1f9d056ca730c77e": "2026-11-18T09:53:17.870176+00:00",
       "6f0e60312515bdc298ca184809a18cab822f261bb587f60d291cd022f911f65d": "2026-11-30T20:53:33.841288+00:00",
       "6f394e58cdea9cc88d5576726a1a20b0f5ca7d3d718f187f497d235135dd16c3": "2026-11-27T23:57:36.012029+00:00",
-      "6f3bcced08d5002826c7a8560ddd722edf38d59aba55cabaf414ac87dc5e07a0": "2026-11-10T15:08:36.797092+00:00",
       "6f40937e59088384a65c9361a4e714b9ce2649b0f511435e2668e88d714b2895": "2026-12-03T13:49:36.414772+00:00",
       "6f44b4b85d810cf79ecfea99e47b23756954ae25e58fccf6ef275987e70fac9d": "2026-11-24T14:24:09.708247+00:00",
       "6f54c54b93bea5cb87588d160e45a3b89795918af7e459f1a41d12d2f5d5efec": "2026-11-17T21:37:45.872023+00:00",
@@ -5469,12 +5467,11 @@
       "mandy": "2026-11-24T13:03:01.417127+00:00",
       "onlinejobs": "2026-11-06T22:17:45.069945+00:00",
       "productionhub": "2026-11-24T13:03:01.417127+00:00",
-      "workana": "2026-12-10T14:53:23.144454+00:00"
+      "workana": "2026-12-10T15:12:35.700059+00:00"
     },
     "started_at": "2026-11-03T23:10:52.857612+00:00"
   },
   "posts": {
-    "1xsp6ze": "2026-11-10T15:08:36.797092+00:00",
     "1xsqfz4": "2026-11-10T15:55:11.375359+00:00",
     "1xsqg8f": "2026-11-10T15:55:11.375359+00:00",
     "1xsqge4": "2026-11-10T15:55:11.375359+00:00",
@@ -7540,12 +7537,7 @@
     "99freelas-videomaker-filmmaker-para-captacao-e-edicao-sao-paulo-sp-802109": "2026-12-01T20:41:16.602316+00:00",
     "99freelas-videomaker-para-captacao-em-evento-campinas-sp-798353": "2026-11-14T20:08:05.773819+00:00",
     "99freelas-videomaker-para-captacao-em-evento-safe-experience-798353": "2026-11-13T12:58:41.280124+00:00",
-    "infojobs-agente-locacao-zona-oeste-sp-em-sao-paulo__12149695": "2026-11-10T15:03:16.154244+00:00",
-    "infojobs-analista-atendimento-vendas-credito-pessoal-em-sao-paulo__12164626": "2026-11-10T15:03:16.154244+00:00",
-    "infojobs-analista-tesouraria-pl-area-faturamento-em-sao-paulo__12024076": "2026-11-10T15:03:16.154244+00:00",
-    "infojobs-analista-vendas-cruzeiro-do-sul-em-sao-paulo__12092486": "2026-11-10T15:03:16.154244+00:00",
     "infojobs-analista-vendas-seguro-acidentes-pessoais-em-sao-paulo__12115638": "2026-11-10T15:34:32.767525+00:00",
-    "infojobs-aplicadora-jet-bronze-centro-estetico-bairro-alphaville-em-sao-paulo__12174640": "2026-11-10T15:03:16.154244+00:00",
     "infojobs-atendente-cafeteria-i-votorantim-sp-em-sao-paulo__12158489": "2026-11-29T11:20:37.524497+00:00",
     "infojobs-cinegrafistaeditor-video-em-rio-janeiro__12203406": "2026-12-10T15:02:14.388391+00:00",
     "infojobs-costureira-em-sao-paulo__12184988": "2026-11-26T12:10:42.538964+00:00",
@@ -7575,7 +7567,6 @@
     "infojobs-estagio-social-media-editor-video-1352-em-mato-grosso-do-sul__12267085": "2026-12-01T18:44:40.812789+00:00",
     "infojobs-social-media-videomaker-foco-edicao-criativa-em-sao-paulo__12212924": "2026-11-16T17:38:34.046337+00:00",
     "infojobs-televendedor-em-sao-paulo__12165196": "2026-12-03T06:15:37.290236+00:00",
-    "infojobs-vendedor-loja-shopping-d-em-sao-paulo__12179628": "2026-11-10T15:03:16.154244+00:00",
     "infojobs-vendedora-santo-amaro-shopping-gmais-em-sao-paulo__12184824": "2026-11-13T06:11:25.354529+00:00",
     "infojobs-vendedora-santo-andre-em-sao-paulo__12184690": "2026-11-19T12:29:44.492678+00:00",
     "infojobs-vendedora-teodoro-sampaio-faria-lima-em-sao-paulo__12184994": "2026-11-10T15:34:32.767525+00:00",
@@ -7637,7 +7628,6 @@
     "linkedin-4487861947": "2026-11-11T05:31:13.531425+00:00",
     "linkedin-4487895147": "2026-11-11T09:59:50.323357+00:00",
     "linkedin-4487898493": "2026-11-11T10:20:32.253043+00:00",
-    "linkedin-4487912604": "2026-11-10T15:03:16.154244+00:00",
     "linkedin-4487977809": "2026-11-11T05:31:13.531425+00:00",
     "linkedin-4488200482": "2026-11-11T18:34:32.049492+00:00",
     "linkedin-4488206904": "2026-11-12T09:59:55.400853+00:00",
